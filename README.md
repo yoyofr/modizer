@@ -73,13 +73,13 @@ Other main libs & frameworks:
 ```
 [ LANGUAGES BREAKDOWN ]
 
-C            --> 3,838,100 lines
-C++          --> 2,559,673 lines
-Objective-C++ --> 98,501 lines
+C            --> 3,838,774 lines
+C++          --> 2,560,279 lines
+Objective-C++ --> 98,714 lines
 Objective-C  --> 51,933 lines
-GLSL         --> 1,888 lines
-Others       --> 4,961,373 lines
+GLSL         --> 2,363 lines
+Others       --> 4,883,272 lines
 
-[ TOTAL LINES OF CODE: 11,511,468 ]
+[ TOTAL LINES OF CODE: 11,435,335 ]
 ```
 <!-- LANGUAGES BREAKDOWN END -->
